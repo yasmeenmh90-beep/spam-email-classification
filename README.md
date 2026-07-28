@@ -174,7 +174,7 @@ spam-email-classification/
 ├── emails.csv               # Dataset used for training and testing
 └── README.md                # Project documentation
 ```
----
+
 
 ## Author
 
