@@ -1,3 +1,4 @@
+
 # 📧 Spam Email Classification Using Machine Learning
 
 ## Overview
@@ -169,16 +170,10 @@ Dataset → Data Cleaning → Text Preprocessing → TF-IDF Feature Extraction �
 ```text
 spam-email-classification/
 │
-├── dataset/
-├── notebooks/
-├── models/
-├── reports/
-├── images/
-├── requirements.txt
-├── README.md
-└── spam_classifier.ipynb
+├── Assesment_Project.ipynb   # Complete machine learning workflow
+├── emails.csv               # Dataset used for training and testing
+└── README.md                # Project documentation
 ```
-
 ---
 
 ## Author
